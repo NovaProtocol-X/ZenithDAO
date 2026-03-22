@@ -74,4 +74,4 @@ ZenithDAO welcomes contributions of new governance modules and improvements to e
 
 ## License
 
-This project is licensed under the [GPL-3.0 License](./LICENSE).
+This project is licensed under the [MIT License](./LICENSE).
